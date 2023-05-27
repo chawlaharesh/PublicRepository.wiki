@@ -1,8 +1,5 @@
 Ranjit – iOS Developer
 
-![image](https://github.com/chawlaharesh/PublicRepository/assets/134778087/f8869403-dca9-47c5-8fde-b66096578128)
-
-
 .
 Experience Summary	 
 ●	About 10 years of IT experience in Analysis, Architecture, Design, Development, Testing and Implementation of various Client / Server, iOS(iPhone/iPad) and Web Applications.
