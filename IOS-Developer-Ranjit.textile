@@ -1,0 +1,209 @@
+Ranjit – iOS Developer
+.
+Experience Summary	 
+●	About 10 years of IT experience in Analysis, Architecture, Design, Development, Testing and Implementation of various Client / Server, iOS(iPhone/iPad) and Web Applications.
+●	Mobile Development experience of over 8 years in iPhone/iPad development in native Objective C and Swift starting with iOS SDK from version 4 to latest iOS SDK.
+●	Involved in the whole process from idea to deployment using agile methodology. Specialized in commercial and enterprise applications.
+●	Good knowledge in core concepts like Object Oriented Programming, Memory Management, Data Structures, MVC and MVVM pattern. Experience in working with third party libraries and frameworks and integrating them with Cocoa pods and swift package manager.
+●	Knowledge of App distribution and provisioning on Apple developer portal. Enterprise app distribution and deployment.
+●	Able to communicate with different teams.
+●	Experience in leading a team and in coordinating closely with QA and business analysts.
+
+Skills	
+Languages: C, C++, Objective C, Swift, Swift UI
+Tools: XCode IDE, JIRA, Bugzilla, Slack, Trello
+Code Management: GIT, GitHub, GitLab, Bitbucket  
+Framework and Addons: Core Graphics, Core Data, map Kit, Store Kit, IO Socket, Pod integration, Swift packages and other third-party library integration along payment get way.
+Database: SQLite, Core data, Firebase, Fir store
+
+Certificates	
+1. Firebase Fire store for iOS from Udemy
+2. Core Data and Realm - Master Data Persistence for iOS from Udemy
+3. Master iOS Auto Layout (Swift/XCode) from Udemy
+
+Professional Experience	 
+
+FareUpThere
+●	Search and compare flights across 1000s of airlines all in one place. We cover both the domestic and international market to find the hottest deals, even last-minute flights. Our specialized and optimized booking engine ensures you always get the lowest prices on airfare and help make your travel pocket-friendly.
+●	Update design and develop flight search, search filter, gift card, flight details and profile modules.
+●	API integration, Bug fixes, Design changes
+.
+Technology: swift, PHP, AWS
+
+Afritia
+●	Afritia is an e-commerce application. it is place where buying and selling meets with interacting, socializing and communicating throughout the transaction experience
+●	Design and develop all modules.
+●	Design local database and API integration. 
+
+Technology: Swift, Oracle DB, PHP, PayPal Integration
+
+
+
+
+
+
+XrentY
+●	XrentY is a peer-to-peer platform to share different vehicle types. Vehicles include bicycles, motor vehicles (motorcycles, cars, trucks), watercraft (Yates, boats), amphibious vehicles (screw-propelled vehicle, hovercraft), aircraft (Jets, helicopters).
+●	Design and develop profile sale management, payment modules.
+●	Design local database and API integration, Maintenance and bug fixing. 
+
+Technology: Swift, MongoDB, JAVA
+
+
+Africa On Demand
+●	It’s an app which provide all in one functionality for entertainment. Live news channel, Live Radio channel, Create your video library or playlist, Upload and view video. Create a book library and Read books, Create your links and share your media. Live video comment, Like and share video to other social platforms. Review and follow  other user profiles.
+●	Design and develop all modules.
+●	Create a custom player, Add live comment while watching video.
+
+Technology: swift, JAVA, Oracle
+
+
+Music LinkUp
+●	Find and connect with professionals from every sector of the music industry, Find Friends and colleagues to add to your network. See updates on their activity and reach out via the app to stay in touch. Watch the latest news in the music industry. Share articles, comments, and knowledge with your network. Use your profile as a virtual resume for the music industry , chat with the other profile privately.
+●	Develop all modules, Design and Architecture for Mobile application.
+
+Technology: Swift, PHP, AWS
+
+
+Fashion Snoop
+●	It’s. The official FS app brings the latest trend stories and runway coverage straight to your mobile device.
+●	Develop all modules, Design and Architecture for Mobile application.
+●	Application is presented in the New York fashion week event.
+
+Technology: swift, asp.net c-sharp, Oracle
+
+
+Zeeba
+●	This is a social entertainment application designed for finding who is the best, greatest or fan favorite in everything from entertainment, sports, education to serious personal questions in race and gender. All Categories are geared towards fast responses to avoid over analyzing.
+●	Design and Code Screen – Update design, Login, Help, Quick question answer view, Result.
+
+Technology: Swift, PHP, MySQL
+
+
+Jazzro
+●	This Jazzro app is used to integrate your contacts with your Jazzro Contact Manager on the go. Whether you want to simply add a contact, look up contact information from an existing contact, or just manage your groups and contacts, you can use the Jazzro app to always have all of your contacts at your fingertips 24/7
+●	Update with new design, Sync contact list through API, Contact add or edit screen. Manage favorite contact with group, send message or email to group contact
+
+Technology: Swift, PHP, MySQL
+
+
+TravBud
+●	Hotel booking management app with social media platform, User can also add feed with image and video, add comments and like or dislike the feed, share hotel details and location.
+●	Developed and Design Screen – Login, Register, Profile, Review, Help.
+
+Technology: Swift, PHP, MySQL
+
+
+Updown Nightlife (Swift + ObjectiveC)
+●	It’s an app which allows its users to show upcoming events, booking for new events in clubs, bars and restaurants. Users can also add feed with image and video, add comments and like or dislike the feed, share or email the events.
+●	Developing and Analyzing Screen – Custom controls, Login, Help, Review, Invite and Event details.
+●	Online and offline management with JSON, API and Core Data.
+
+Technology: Objective-C, Swift, PHP, MySQL
+
+
+Book My Food
+●	It’s an app which allows its users to online order of food from various food joints with home delivery or pick up options in an easiest & fastest way.
+●	Developing and designing Screen – Sign In, Signup, Manage cart items, Help, Feeds, Review screen, and Restaurant details.
+●	Offline profile and order data management.	
+
+Technology: Swift, PHP, asp.net, AWS
+
+
+Zoomi PDPU
+●	This application is providing digital management of college campuses. Application for Faculty, Student and Parents.
+●	Profile screen, Parent and faculty chat, Login, Campus event detail screen, Student Assignments screen
+
+Technology: Objective-c, PHP, AWS
+
+
+Daily Satsang.
+●	This application is developed for show the details of BAPS daily Activity and upcoming events
+●	Upgraded for iPhone6 and iPhone6plus with new design, Client communication, Developing, Resolving previous version issues and testing.
+●	Online JSON Data passing with API.	
+
+True Solicitors
+●	This application is developing for applied claims and its progress tracking.
+●	Custom UI Design, and Development, Client communication, Developing, Analyzing and testing.
+●	Online JSON Data passing with API.	
+
+itCoins Wallet
+●	This application is developed for maintaining virtual wallet by itCoins SDK.
+●	Integrate SDK, Custom animation, Custom controls design.
+
+Call Board
+●	This application is developed for managing attendance for workers in a custom calendar.
+●	Sync attendance to server, manage offline data, integrate custom calendar, Issues Fixing in exist app. Redesign, upgraded for iPhone6 and iPhone6 Plus.
+
+Magnitude (What’s Up Restaurant, Real State, Petroleum)
+●	This application is developing for getting clients feedback in different area of services like Restaurant, Real State and Petroleum services.
+●	Design user interface according to new design, combine three apps inside one app, add comment and viewing other user profile screen, live chat.
+●	Integrated API, JSON parsing, offline data with core data, design line graph with core plot lib.
+
+Qwiches (iPhone, iPad)
+●	This application is developed for online food booking with mobile and table booking in all Qwiches Restaurant with iPad.
+●	Developed a new separate app for online booking in iPhone, Fixed some issues in iPad table app, Manage item Cart, Update User Profile screen and Home Screen.
+
+SLIM
+●	This application is developed for controlling the traffics on Netherlands roads and generating redeem points for the user who does travel through traffic free roads.
+●	Generating trips from KML, Customized user interfaces, issues fixing, live traffic update from json data, custom road drawing on map with live data, updated for iOS7
+
+Nue Sale
+●	An iPad application for Manage the inventory of fast-moving consumer goods from various vendors.
+●	Update app design for iOS 7, custom and dynamic table cells in grid view for different types of goods detail. Integrate iDynamo library for card swapping with (iPhone External Device), Create Sale Graph with Core plot lib.
+●	Data sync between magneto server and iPhone, Used SQLite for local storage.
+
+
+Party 2 Profit (iPhone, iPad)
+●	Application for chain or network marketing.
+●	Custom UI Designing, Dynamic chart drawing, Customized Graphics without Images.
+●	Online with XML (SOAP) Parsing, JSON response.
+
+You Are So Rude
+●	Sending an email out to a rude person so the user doesn't have to. For the user to learn more about civility/politeness so they never act rude.
+●	Designing and customizing app Drop-down menu, Developing analyzing and testing.
+●	Online with JSON, API Integration, send email with custom greetings (image and text).
+
+Pay Up- The bat app
+●	App is developed for creating, playing, editing fun bets on football, hockey and soccer games.
+●	Re-Design app, developing analyzing and testing, added In-App Purchase, Ad-Whirl, Flurry, Share kit, Urban airship.
+●	Local data management and sync data when the app opens.
+
+InstaWords - Text for Picture
+●	Create greetings and share your words with sweet pictures. Simply write some sweet text, make it look sweet, then share it to Instagram, Facebook, twitter and more!
+●	UI Design and Development, add more features with Pro, In-App Purchase, share kit, Urban airship for push notification, Integrate Chart Booster ad framework. Separate app for holiday edition.
+●	Core graphics, social network sharing, Image uploading/ downloading base 64.
+
+Splitsville - You Vs. Celebrities Love Tracker.
+●	Splitsville is here to prove to you that we're better off than celebrities because we keep our relationships from sizzling out! We do this by giving you fun & quirky comparisons of the length of your relationship vs. famous couples. Always celebrate the little wins! Track the length of your relationship by easily inputting the start date Add and edit your relationship photo Get updates every time the length of your relationship lasts longer than a famous couple’s.
+●	UI Design and Development, In-App Purchase, share kit, Urban airship, Win Reminder Badges with pro version
+●	SQLite Database, Local notification
+
+
+
+Marq.me
+●	Unique Personal ID Application for Social Living. Marq.Me provides a unique environment for connecting to others. Use the website to create profiles that hold the information you want to exchange with someone, e.g. friends and family, office or staff members, investment or financial services or in other situations. Create groups to connect yourself with others and share information privately, such as messages, images, sounds/recordings or videos. Create groups via the app and scan each other's groups or profiles to share information.
+●	UI Design and Development of screens - Create and edit My Group, get my marq ID screen, generate QR code for my Id, SignUp and Login screen. Share information to group members, send requests for new contact and accept requests from new members, notification.
+●	API service implementation, integrate contact fetching API, Create QR Code framework. 
+
+
+
+Africa News from TAF times.com
+●	Africa News (Times of Africa) from taftimes.com offers the latest News, Entertainment, Sports, Business, Lifestyle and more directly to you iPhone and iPad for free. You can access everything on taftimes.com on your iPhone and iPad.
+●	UI Design and Development, fetch news through API, share news by Email, Facebook, like - dislike and add comments on news.
+
+
+
+In-flyer iPhone app
+●	Made for finding nearby restaurants from current locations in Canada.
+●	Find Direction for favorite’s restaurant, rating the restaurant, Find nearby, PDF Menu for restaurant food items.
+
+
+	 
+Education	  
+ Master in Computer Application (2011) with First Class from Gujarat University, Ahmedabad
+Bachelor of Commerce (2001) with First Class from Gujarat University, Ahmedabad
+12th Commerce (1999) Gyandeep High school ONGC, Gujrat education board
+10th  (1997) Gyandeep High school ONGC, Gujrat education board
+
+
